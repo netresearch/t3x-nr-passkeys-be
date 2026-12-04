@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: GPL-2.0-or-later
  */
 
@@ -11,9 +11,9 @@ $EM_CONF[$_EXTKEY] = [
     'title' => 'Passkeys Backend Authentication',
     'description' => 'Passwordless backend login with Passkeys (WebAuthn/FIDO2): one-click sign-in with Touch ID, Face ID, YubiKey or Windows Hello.',
     'category' => 'be',
-    'author' => 'Netresearch DTT GmbH',
+    'author' => 'Lufox Digital GmbH',
     'author_email' => '',
-    'author_company' => 'Netresearch DTT GmbH',
+    'author_company' => 'Lufox Digital GmbH',
     'state' => 'stable',
     'version' => '1.1.0',
     'constraints' => [

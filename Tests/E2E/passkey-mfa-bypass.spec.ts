@@ -17,7 +17,7 @@ import { test, expect, loginAsAdmin, ADMIN_PASS, ADMIN_USER } from './fixtures';
  * provider: a passkey login on a fresh browser session must skip the TOTP
  * challenge, a password login must still ask for it.
  *
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: GPL-2.0-or-later
  */
 

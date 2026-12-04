@@ -1,4 +1,4 @@
-<!-- Copyright (c) 2025-2026 Netresearch DTT GmbH -->
+<!-- Copyright (c) 2025-2026 Lufox Digital GmbH -->
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
 <!-- FOR AI AGENTS - Human readability is a side effect, not a goal -->
 <!-- Managed by agent: keep sections and order; edit content, not structure. Last updated: 2026-08-19 -->
@@ -10,14 +10,14 @@
 
 ## Project Overview
 
-Call every Netresearch-owned reusable GitHub Actions workflow at `@main`. Never pin it to a commit SHA or version tag, vendor a frozen copy, or add a check that enforces a pin. This applies to nested calls as well.
+Call every Lufox-owned reusable GitHub Actions workflow at `@main`. Never pin it to a commit SHA or version tag, vendor a frozen copy, or add a check that enforces a pin. This applies to nested calls as well.
 
 **nr_passkeys_be** -- TYPO3 extension for passwordless backend login via WebAuthn/FIDO2 Passkeys (TouchID, FaceID, YubiKey, Windows Hello).
 Per-group enforcement with gradual rollout (Off → Encourage → Required → Enforced), admin dashboard with adoption stats, onboarding UX (banner, interstitial, reminders).
 
 | Key | Value |
 |-----|-------|
-| Vendor | Netresearch DTT GmbH |
+| Vendor | Lufox Digital GmbH |
 | Composer | `netresearch/nr-passkeys-be` |
 | Extension key | `nr_passkeys_be` |
 | Namespace | `Netresearch\NrPasskeysBe` |
@@ -45,7 +45,7 @@ Per-group enforcement with gradual rollout (Off → Encourage → Required → E
 | CGL check / fix | `composer ci:test:php:cgl` / `composer ci:cgl` | 5s |
 | Static analysis | `composer ci:test:php:phpstan` | 10s |
 | Rector (dry-run) | `composer ci:test:php:rector` | 10s |
-| Canonical formatting (CI job of that name) | printer from `netresearch/php-ast-edit-skill` at the workflow's `PRINTER_REF`, then `composer ci:cgl`, then `git diff --exit-code`; commands in `CONTRIBUTING.md` § Code Style | 10s |
+| Canonical formatting (CI job of that name) | printer from `lufox-digital/php-ast-edit-skill` at the workflow's `PRINTER_REF`, then `composer ci:cgl`, then `git diff --exit-code`; commands in `CONTRIBUTING.md` § Code Style | 10s |
 | Unit tests | `composer ci:test:php:unit` | 5s |
 | Fuzz tests | `composer ci:test:php:fuzz` | 5s |
 | Functional tests | `composer ci:test:php:functional` | 30s |
@@ -128,7 +128,7 @@ Golden samples per area live in the scoped AGENTS.md files (Classes, Tests).
 - RateLimiterService uses atomic locking (LockFactory) with dual counters (per-IP + per-username)
 - Encryption key access centralized in ExtensionConfigurationService::getEncryptionKey()
 - Dashboard widgets (`Classes/Widgets/`) are registered on TYPO3 v14.3+ only via the guarded `Configuration/Services.Dashboard.php`
-- The public API reaches past this repository: [`netresearch/t3x-nr-passkeys-fe`](https://github.com/netresearch/t3x-nr-passkeys-fe) requires this extension and imports `Service\RateLimiterService`, `Service\ChallengeService`, `Service\ExtensionConfigurationService`, `Domain\Dto\PasskeyAudienceStats` and `Widgets\Adoption\PasskeyAdoptionStatsProviderInterface`. Before removing or changing a public method, class or constructor there, search the frontend's `Classes/` for the symbol. For a change both need, the frontend migrates first and this extension's breaking release follows; the reverse order makes the broken pair installable for a release.
+- The public API reaches past this repository: [`lufox-digital/t3x-nr-passkeys-fe`](https://github.com/lufox-digital/t3x-nr-passkeys-fe) requires this extension and imports `Service\RateLimiterService`, `Service\ChallengeService`, `Service\ExtensionConfigurationService`, `Domain\Dto\PasskeyAudienceStats` and `Widgets\Adoption\PasskeyAdoptionStatsProviderInterface`. Before removing or changing a public method, class or constructor there, search the frontend's `Classes/` for the symbol. For a change both need, the frontend migrates first and this extension's breaking release follows; the reverse order makes the broken pair installable for a release.
 
 ## Changelog
 

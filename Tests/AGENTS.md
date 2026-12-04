@@ -1,4 +1,4 @@
-<!-- Copyright (c) 2025-2026 Netresearch DTT GmbH -->
+<!-- Copyright (c) 2025-2026 Lufox Digital GmbH -->
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
 <!-- Managed by agent: keep sections and order; edit content, not structure. Last updated: 2026-10-07 -->
 
@@ -6,7 +6,7 @@
 
 ## Overview
 
-Call every Netresearch-owned reusable GitHub Actions workflow at `@main`. Never pin it to a commit SHA or version tag, vendor a frozen copy, or add a check that enforces a pin. This applies to nested calls as well.
+Call every Lufox-owned reusable GitHub Actions workflow at `@main`. Never pin it to a commit SHA or version tag, vendor a frozen copy, or add a check that enforces a pin. This applies to nested calls as well.
 
 Six test suites: PHP Unit, Fuzz, Functional (PHPUnit ^11.5||^12.1||^13.0 + TYPO3 testing-framework ^8.2||^9.0), JavaScript (Vitest), E2E (Playwright), and Architecture (PHPat, runs inside PHPStan).
 

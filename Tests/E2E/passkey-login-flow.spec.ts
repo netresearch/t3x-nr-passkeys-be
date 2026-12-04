@@ -17,7 +17,7 @@ import { test, expect, loginAsAdmin, ADMIN_PASS, ADMIN_USER } from './fixtures';
  *   - Admin user: admin / Joh316!!
  *   - Chromium-based browser (for CDP Virtual Authenticator support)
  *
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: GPL-2.0-or-later
  */
 

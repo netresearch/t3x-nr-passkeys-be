@@ -1,4 +1,4 @@
-..  Copyright (c) 2025-2026 Netresearch DTT GmbH
+..  Copyright (c) 2025-2026 Lufox Digital GmbH
 ..  SPDX-License-Identifier: GPL-2.0-or-later
 
 ..  include:: ../Includes.rst.txt
@@ -149,7 +149,7 @@ in the table can log in with a password regardless of the
     enforcement counts all non-deleted, non-revoked
     credentials regardless of which domain they were
     registered on (see `ADR-0002
-    <https://github.com/netresearch/t3x-nr-passkeys-be/blob/main/docs/adr/0002-no-rpid-aware-enforcement.md>`__).
+    <https://github.com/lufox-digital/t3x-nr-passkeys-be/blob/main/docs/adr/0002-no-rpid-aware-enforcement.md>`__).
     If production credentials are imported into a different
     environment, users appear to have passkeys (blocking
     password login) even though those passkeys do not work

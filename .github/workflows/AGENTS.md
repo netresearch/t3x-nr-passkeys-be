@@ -1,4 +1,4 @@
-<!-- Copyright (c) 2025-2026 Netresearch DTT GmbH -->
+<!-- Copyright (c) 2025-2026 Lufox Digital GmbH -->
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
 <!-- Managed by agent: keep sections and order; edit content, not structure. Last updated: 2026-10-07 -->
 
@@ -6,20 +6,20 @@
 
 ## Overview
 
-Call every Netresearch-owned reusable GitHub Actions workflow at `@main`. Never pin it to a commit SHA or version tag, vendor a frozen copy, or add a check that enforces a pin. This applies to nested calls as well.
+Call every Lufox-owned reusable GitHub Actions workflow at `@main`. Never pin it to a commit SHA or version tag, vendor a frozen copy, or add a check that enforces a pin. This applies to nested calls as well.
 
-All CI is delegated to central reusable workflows in `netresearch/typo3-ci-workflows` and `netresearch/.github`. Local files are thin callers: `ci.yml` carries the extension-specific test matrix (intentional drift), `checks.yml` is the byte-identical, drift-enforced security/quality gate shared by every typo3-extension repo.
+All CI is delegated to central reusable workflows in `lufox-digital/typo3-ci-workflows` and `lufox-digital/.github`. Local files are thin callers: `ci.yml` carries the extension-specific test matrix (intentional drift), `checks.yml` is the byte-identical, drift-enforced security/quality gate shared by every typo3-extension repo.
 
 ## Workflow files
 | File | Purpose |
 |------|---------|
 | `ci.yml` | Test matrix (PHP 8.2-8.6 x TYPO3 ^12.4/^13.4/^14.3; PHP 8.6 not with ^12.4). Thin caller of `typo3-ci-workflows/ci.yml@main`: lint, cgl, phpstan (+ unpinned advisory), rector, unit, functional (MySQL), docs render, gate `ci / All CI checks` |
 | `checks.yml` | Security/quality gate. Calls security (composer-audit + opengrep), betterleaks, zizmor, fuzz (fuzz tests; `run-mutation-tests` is not set, so no mutation testing), license-check, codeql, scorecard, dependency-review, pr-quality; gate `All security checks` |
-| `harness-verify.yml` | Agent-harness consistency check via `Build/Scripts/verify-harness.sh` (thin caller of `netresearch/.github` script-check) |
+| `harness-verify.yml` | Agent-harness consistency check via `Build/Scripts/verify-harness.sh` (thin caller of `lufox-digital/.github` script-check) |
 | `release.yml` | Release orchestrator -- tag push triggers build + TER publish + Packagist verify + docs verify + atomic GitHub release. Thin caller of `typo3-ci-workflows/release-typo3-extension.yml@main` |
 | `republish.yml` | `workflow_dispatch` manual re-run of TER / docs / Packagist verification for an existing tag. Never mutates the GitHub release. Thin caller of `typo3-ci-workflows/republish.yml@main` |
 | `docs.yml` | Documentation render check (`typo3-ci-workflows/docs.yml@main`) |
-| `js-tests.yml` | Vitest suite (`npm run test:js:coverage`) via the shared `netresearch/.github` `node-test.yml`; coverage to Codecov flag `js` (informational project status; the default project status covers the PHP flags) |
+| `js-tests.yml` | Vitest suite (`npm run test:js:coverage`) via the shared `lufox-digital/.github` `node-test.yml`; coverage to Codecov flag `js` (informational project status; the default project status covers the PHP flags) |
 | `check-template-drift.yml` | Enforces that `checks.yml` stays byte-identical to the org template |
 | `ddev-hardening.yml` | Local job: DDEV ref-name sanitization check |
 | `auto-merge-deps.yml` | Auto-merge dependency PRs (Dependabot/Renovate) |
@@ -62,6 +62,6 @@ All CI is delegated to central reusable workflows in `netresearch/typo3-ci-workf
 - The GitHub release is created LAST, atomically, with all assets. Never edit a published release; cut a new version instead. Compatible with GitHub Immutable Releases.
 
 ## When stuck
-- Reusable inputs/behavior: read the workflow source in `netresearch/typo3-ci-workflows` (`gh api` or local checkout) -- it is the authority, not this file
+- Reusable inputs/behavior: read the workflow source in `lufox-digital/typo3-ci-workflows` (`gh api` or local checkout) -- it is the authority, not this file
 - Merge-queue stalls: check which contexts the ruleset requires vs which the event actually produces
 - Root `AGENTS.md` for project-wide rules
