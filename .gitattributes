@@ -52,4 +52,3 @@
 
 # Agent instruction files, at every level
 AGENTS.md           export-ignore
-CLAUDE.md           export-ignore
