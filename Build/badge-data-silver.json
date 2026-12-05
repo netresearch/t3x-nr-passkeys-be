@@ -9,13 +9,13 @@
   "code_of_conduct_justification": "CODE_OF_CONDUCT.md implements the Contributor Covenant 3.0. Referenced from CONTRIBUTING.md. See https://github.com/lufox-digital/t3x-nr-passkeys-be/blob/main/CODE_OF_CONDUCT.md",
 
   "roles_responsibilities_status": "Met",
-  "roles_responsibilities_justification": "CODEOWNERS defines @netresearch/typo3-team ownership of all code areas (Classes/, Tests/, .github/). CONTRIBUTING.md defines contributor roles and expectations. See https://github.com/lufox-digital/t3x-nr-passkeys-be/blob/main/.github/CODEOWNERS and https://github.com/lufox-digital/t3x-nr-passkeys-be/blob/main/CONTRIBUTING.md",
+  "roles_responsibilities_justification": "CODEOWNERS defines @lufox-digital/typo3 ownership of all code areas (Classes/, Tests/, .github/). CONTRIBUTING.md defines contributor roles and expectations. See https://github.com/lufox-digital/t3x-nr-passkeys-be/blob/main/.github/CODEOWNERS and https://github.com/lufox-digital/t3x-nr-passkeys-be/blob/main/CONTRIBUTING.md",
 
   "access_continuity_status": "Met",
-  "access_continuity_justification": "The GitHub organization (lufox-digital) owns the repository with multiple team members having admin access via @netresearch/typo3-team. Repository access is not dependent on any single individual. CODEOWNERS assigns team ownership. See https://github.com/lufox-digital/t3x-nr-passkeys-be and https://github.com/lufox-digital/t3x-nr-passkeys-be/blob/main/.github/CODEOWNERS",
+  "access_continuity_justification": "The GitHub organization (lufox-digital) owns the repository with multiple team members having admin access via @lufox-digital/typo3. Repository access is not dependent on any single individual. CODEOWNERS assigns team ownership. See https://github.com/lufox-digital/t3x-nr-passkeys-be and https://github.com/lufox-digital/t3x-nr-passkeys-be/blob/main/.github/CODEOWNERS",
 
   "bus_factor_status": "Met",
-  "bus_factor_justification": "Project is owned by Lufox Digital GmbH organization with team-level access (@netresearch/typo3-team). Multiple developers have repository access. Knowledge documented in 11 RST documentation chapters, AGENTS.md, and ADRs for onboarding. See https://github.com/lufox-digital/t3x-nr-passkeys-be/blob/main/.github/CODEOWNERS and https://github.com/lufox-digital/t3x-nr-passkeys-be/tree/main/Documentation",
+  "bus_factor_justification": "Project is owned by Lufox Digital GmbH organization with team-level access (@lufox-digital/typo3). Multiple developers have repository access. Knowledge documented in 11 RST documentation chapters, AGENTS.md, and ADRs for onboarding. See https://github.com/lufox-digital/t3x-nr-passkeys-be/blob/main/.github/CODEOWNERS and https://github.com/lufox-digital/t3x-nr-passkeys-be/tree/main/Documentation",
 
   "documentation_roadmap_status": "Met",
   "documentation_roadmap_justification": "GitHub Issues with the 'enhancement' label serve as a public roadmap. Feature requests are tracked via structured issue templates. See https://github.com/lufox-digital/t3x-nr-passkeys-be/issues?q=label%3Aenhancement and https://github.com/lufox-digital/t3x-nr-passkeys-be/blob/main/.github/ISSUE_TEMPLATE/feature_request.md",

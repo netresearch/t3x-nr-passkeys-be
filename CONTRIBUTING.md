@@ -108,7 +108,7 @@ This extension follows the organisation-wide Lufox policies:
   repository.
 
 [`.github/CODEOWNERS`](.github/CODEOWNERS) assigns every path of this
-repository to the `@netresearch/typo3` team.
+repository to the `@lufox-digital/typo3` team.
 
 Checks that run on every pull request in this repository:
 
