@@ -6,7 +6,7 @@
  * DocumentService.ready() never resolves, so a module's constructor does not
  * start talking to the backend; the test drives the method it covers itself.
  *
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: GPL-2.0-or-later
  */
 export default { ready: () => new Promise(() => {}) };

@@ -1,4 +1,4 @@
-<!-- Copyright (c) 2025-2026 Netresearch DTT GmbH -->
+<!-- Copyright (c) 2025-2026 Lufox Digital GmbH -->
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
 
 # Contributing to nr_passkeys_be
@@ -57,7 +57,7 @@ composer ci:cgl
 ```
 
 The `Canonical formatting` CI job also runs the canonical printer from
-[`netresearch/php-ast-edit-skill`](https://github.com/netresearch/php-ast-edit-skill)
+[`lufox-digital/php-ast-edit-skill`](https://github.com/lufox-digital/php-ast-edit-skill)
 before PHP-CS-Fixer and fails when the tree changes. To run the same check
 locally, check out the printer at the `PRINTER_REF` that
 `.github/workflows/canonical-formatting.yml` sets, outside this repository.
@@ -67,7 +67,7 @@ the final `git diff` then shows only what the printer and PHP-CS-Fixer changed.
 ```bash
 REF=$(sed -n 's/^ *PRINTER_REF: *//p' .github/workflows/canonical-formatting.yml) &&
 PRINTER=$(mktemp -d) &&
-git clone --depth 1 --branch "$REF" https://github.com/netresearch/php-ast-edit-skill.git "$PRINTER" &&
+git clone --depth 1 --branch "$REF" https://github.com/lufox-digital/php-ast-edit-skill.git "$PRINTER" &&
 composer install --no-dev --working-dir="$PRINTER" &&
 php "$PRINTER/bin/php-ast-edit" format --path . &&
 composer ci:cgl &&
@@ -85,25 +85,25 @@ git diff --exit-code
 
 ## Reporting Issues
 
-- **Bugs**: Use the [bug report template](https://github.com/netresearch/t3x-nr-passkeys-be/issues/new?template=bug_report.md)
-- **Features**: Use the [feature request template](https://github.com/netresearch/t3x-nr-passkeys-be/issues/new?template=feature_request.md)
+- **Bugs**: Use the [bug report template](https://github.com/lufox-digital/t3x-nr-passkeys-be/issues/new?template=bug_report.md)
+- **Features**: Use the [feature request template](https://github.com/lufox-digital/t3x-nr-passkeys-be/issues/new?template=feature_request.md)
 - **Security**: See [SECURITY.md](SECURITY.md) for responsible disclosure
 
 ## Governance and policies
 
-This extension follows the organisation-wide Netresearch policies:
+This extension follows the organisation-wide Lufox policies:
 
-- [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md):
+- [Governance](https://github.com/lufox-digital/.github/blob/main/GOVERNANCE.md):
   ownership, roles, how decisions are made and how conflicts are resolved.
-- [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md):
+- [Roadmap](https://github.com/lufox-digital/.github/blob/main/ROADMAP.md):
   planned and excluded work for the next twelve months.
-- [Handling of dependency and code analysis findings](https://github.com/netresearch/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings):
+- [Handling of dependency and code analysis findings](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings):
   which vulnerability, licence and static-analysis findings must be fixed,
   by when, and how exceptions are recorded.
-- [Secret management](https://github.com/netresearch/.github/blob/main/SECURITY.md#secret-management):
+- [Secret management](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#secret-management):
   where CI and release credentials are stored, who may use them, how
   committed secrets are detected, and when secrets are rotated.
-- [Access roster](https://github.com/netresearch/.github/blob/main/docs/access-roster.md):
+- [Access roster](https://github.com/lufox-digital/.github/blob/main/docs/access-roster.md):
   the people and teams with administrative or write access to this
   repository.
 
@@ -117,7 +117,7 @@ Checks that run on every pull request in this repository:
   through `typo3-ci-workflows`' `security.yml` (`.semgrepignore` names the
   paths this repository leaves out of the scan; which Opengrep findings
   block a pull request is set by the organisation's
-  [static analysis rule](https://github.com/netresearch/.github/blob/main/SECURITY.md#static-analysis-sast));
+  [static analysis rule](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#static-analysis-sast));
   Dependency Review (fails on a newly added dependency with a vulnerability
   of severity high or higher); the PHP licence check (`license-check.yml`,
   fails when the `composer licenses` output matches its forbidden-licence

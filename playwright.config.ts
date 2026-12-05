@@ -12,7 +12,7 @@ import { defineConfig, devices } from '@playwright/test';
  * CI runs the suite from .github/workflows/e2e.yml against TYPO3 13 and 14,
  * through Build/Scripts/ci-e2e.sh, which calls `runTests.sh -s e2e`.
  *
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: GPL-2.0-or-later
  */
 

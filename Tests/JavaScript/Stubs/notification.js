@@ -2,7 +2,7 @@
  * Stand-in for @typo3/backend/notification.js (see vitest.config.mjs).
  * Records every notification a module raises in `notifications`.
  *
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: GPL-2.0-or-later
  */
 export const notifications = [];

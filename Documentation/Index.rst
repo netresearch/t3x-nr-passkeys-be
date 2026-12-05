@@ -1,4 +1,4 @@
-..  Copyright (c) 2025-2026 Netresearch DTT GmbH
+..  Copyright (c) 2025-2026 Lufox Digital GmbH
 ..  SPDX-License-Identifier: GPL-2.0-or-later
 
 ..  include:: Includes.rst.txt
@@ -20,7 +20,7 @@ Passkeys Backend Authentication
     en
 
 :Author:
-    Netresearch DTT GmbH
+    Lufox Digital GmbH
 
 :License:
     This document is published under the

@@ -1,4 +1,4 @@
-# Copyright (c) 2025-2026 Netresearch DTT GmbH
+# Copyright (c) 2025-2026 Lufox Digital GmbH
 # SPDX-License-Identifier: GPL-2.0-or-later
 
 ARG BASE_IMAGE
@@ -6,7 +6,7 @@ FROM $BASE_IMAGE
 
 ENV EXTENSION_KEY "nr_passkeys_be"
 ENV DDEV_SITENAME "nr-passkeys-be"
-ENV GITHUB_URL "https://github.com/netresearch/t3x-nr-passkeys-be"
+ENV GITHUB_URL "https://github.com/lufox-digital/t3x-nr-passkeys-be"
 
 # Remove default Apache index.html and create PHP-based landing page
 RUN rm -f /var/www/html/index.html
@@ -20,7 +20,7 @@ $gitBranch = $gitInfo['branch'] ?? 'unknown';
 $gitCommit = $gitInfo['commit'] ?? 'unknown';
 $prNumber = isset($gitInfo['pr']) && $gitInfo['pr'] !== 'unknown' ? $gitInfo['pr'] : null;
 
-$githubUrl = 'https://github.com/netresearch/t3x-nr-passkeys-be';
+$githubUrl = 'https://github.com/lufox-digital/t3x-nr-passkeys-be';
 $branchUrl = $githubUrl && $gitBranch !== 'unknown' ? $githubUrl . '/tree/' . urlencode($gitBranch) : null;
 $prUrl = $githubUrl && $prNumber ? $githubUrl . '/pull/' . $prNumber : null;
 ?>

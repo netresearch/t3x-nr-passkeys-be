@@ -1,8 +1,8 @@
-<!-- Copyright (c) 2025-2026 Netresearch DTT GmbH -->
+<!-- Copyright (c) 2025-2026 Lufox Digital GmbH -->
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
 
 <p align="center">
-  <a href="https://www.netresearch.de/">
+  <a href="https://www.lufox.de/">
     <img src="Resources/Public/Icons/Extension.svg" alt="nr_passkeys_be extension icon" width="80" height="80">
   </a>
 </p>
@@ -16,7 +16,7 @@
 
 <!-- Row 1: CI/Quality badges -->
 <p align="center">
-  <a href="https://github.com/netresearch/t3x-nr-passkeys-be/actions/workflows/ci.yml"><img src="https://github.com/netresearch/t3x-nr-passkeys-be/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/lufox-digital/t3x-nr-passkeys-be/actions/workflows/ci.yml"><img src="https://github.com/lufox-digital/t3x-nr-passkeys-be/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://codecov.io/gh/netresearch/t3x-nr-passkeys-be"><img src="https://codecov.io/gh/netresearch/t3x-nr-passkeys-be/graph/badge.svg" alt="codecov"></a>
 </p>
 
@@ -32,8 +32,8 @@
   <a href="https://infection.github.io/"><img src="https://img.shields.io/badge/Infection%20MSI-%E2%89%A580%25-brightgreen" alt="Mutation"></a>
   <a href="https://www.php.net/"><img src="https://img.shields.io/badge/PHP-8.2--8.6-blue.svg?logo=php" alt="PHP"></a>
   <a href="https://typo3.org/"><img src="https://img.shields.io/badge/TYPO3-12%20LTS%20%7C%2013%20LTS%20%7C%2014-orange.svg?logo=typo3" alt="TYPO3"></a>
-  <a href="https://github.com/netresearch/t3x-nr-passkeys-be/blob/main/LICENSE"><img src="https://img.shields.io/github/license/netresearch/t3x-nr-passkeys-be" alt="License"></a>
-  <a href="https://github.com/netresearch/t3x-nr-passkeys-be/releases"><img src="https://img.shields.io/github/v/release/netresearch/t3x-nr-passkeys-be" alt="Latest Release"></a>
+  <a href="https://github.com/lufox-digital/t3x-nr-passkeys-be/blob/main/LICENSE"><img src="https://img.shields.io/github/license/lufox-digital/t3x-nr-passkeys-be" alt="License"></a>
+  <a href="https://github.com/lufox-digital/t3x-nr-passkeys-be/releases"><img src="https://img.shields.io/github/v/release/lufox-digital/t3x-nr-passkeys-be" alt="Latest Release"></a>
 </p>
 
 ---
@@ -207,5 +207,5 @@ GPL-2.0-or-later. See [LICENSE](LICENSE).
 ---
 
 <p align="center">
-  Developed and maintained by <a href="https://www.netresearch.de/">Netresearch DTT GmbH</a>
+  Developed and maintained by <a href="https://www.lufox.de/">Lufox Digital GmbH</a>
 </p>
